@@ -5,7 +5,7 @@ Code to reproduce the single-cell RNA-seq analyses of Suarez-Cardenas et al., Fr
 ## Data
 
 - Raw and processed data: GEO accession [GSE346900].
-- Large intermediate files required by the scripts (inputs/, see below): DOI: 10.5281/zenodo.25489814.
+- Large intermediate files required by the scripts (inputs/, see below): DOI: 10.5281/zenodo.25489813.
 - Samples: C1i_BA8037, C4i_BA8038, C5i_BA8039, S2i_BA8040, S3i_BA8041, S4i_BA8042 ([C:control and S:infected]).
 
 - Processed objects used here: `seurat_all`, `seurat_t`, `seurat_b`.
@@ -62,7 +62,7 @@ Notes: scCODA uses MCMC sampling, so small numerical differences between systems
 
 ## Citation
 
-If you use this code, please cite the article above and DOI: 10.5281/zenodo.25489814.
+If you use this code, please cite the article above and DOI: 10.5281/zenodo.25489813.
 
 ## License
 
